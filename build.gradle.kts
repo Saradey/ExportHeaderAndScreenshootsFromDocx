@@ -11,6 +11,7 @@ repositories {
 
 dependencies {
     testImplementation(kotlin("test"))
+    implementation("org.apache.poi:poi-ooxml:5.4.1")
 }
 
 tasks.test {
